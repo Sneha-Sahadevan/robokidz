@@ -4501,6 +4501,15 @@ body .header-wrapper .logo:hover img {
     box-shadow: 0 8px 22px rgba(10, 102, 194, 0.55);
 }
 
+/* WhatsApp Brand Styling */
+.fsw-link-whatsapp {
+    background: #25D366;
+    box-shadow: 0 6px 16px rgba(37, 211, 102, 0.38);
+}
+.fsw-link-whatsapp:hover {
+    box-shadow: 0 8px 22px rgba(37, 211, 102, 0.55);
+}
+
 /* Icon SVGs */
 .fsw-link svg {
     width: 22px;
